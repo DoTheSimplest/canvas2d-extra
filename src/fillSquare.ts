@@ -1,7 +1,4 @@
-export interface IVector {
-	x: number;
-	y: number;
-}
+import type { IVector } from "./IVector";
 
 export function fillSquare(
 	context: CanvasRenderingContext2D,
