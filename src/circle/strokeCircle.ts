@@ -1,4 +1,5 @@
 import type { IVector } from "../IVector";
+import { circle } from "./circle";
 
 export function strokeCircle(
 	context: CanvasRenderingContext2D,
@@ -6,6 +7,6 @@ export function strokeCircle(
 	size: number,
 ) {
 	context.beginPath();
-	context.arc(center.x, center.y, size, 0, 2 * Math.PI);
+	circle(context, center, size);
 	context.stroke();
 }

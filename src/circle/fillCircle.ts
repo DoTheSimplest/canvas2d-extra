@@ -1,4 +1,5 @@
 import type { IVector } from "../IVector";
+import { circle } from "./circle";
 
 export function fillCircle(
 	context: CanvasRenderingContext2D,
@@ -6,6 +7,6 @@ export function fillCircle(
 	size: number,
 ) {
 	context.beginPath();
-	context.arc(center.x, center.y, size, 0, 2 * Math.PI);
+	circle(context, center, size);
 	context.fill();
 }
