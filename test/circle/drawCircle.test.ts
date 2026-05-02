@@ -24,4 +24,17 @@ describe(drawCircle, () => {
 		});
 		document.body.appendChild(canvas);
 	});
+
+	it("draws circle with lineWidth", () => {
+		document.body.innerHTML = "";
+		const canvas = TestCanvas();
+		const context = canvas.getContext("2d");
+		assert(context);
+		drawCircle(context, { x: 100, y: 100 }, 100, {
+			fill: "skyblue",
+			stroke: "orange",
+			lineWidth: 10,
+		});
+		document.body.appendChild(canvas);
+	});
 });

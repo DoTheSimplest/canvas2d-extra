@@ -9,13 +9,16 @@ export function drawCircle(
 	options?: {
 		fill?: string | CanvasGradient | CanvasPattern;
 		stroke?: string | CanvasGradient | CanvasPattern;
+		lineWidth?: number;
 	},
 ) {
 	const fillStyle = options?.fill;
 	const strokeStyle = options?.stroke;
+	const lineWidth = options?.lineWidth;
 
 	if (fillStyle) context.fillStyle = fillStyle;
 	if (strokeStyle) context.strokeStyle = strokeStyle;
+	if (lineWidth) context.lineWidth = lineWidth;
 
 	fillCircle(context, center, radius);
 	strokeCircle(context, center, radius);
