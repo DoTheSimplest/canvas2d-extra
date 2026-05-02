@@ -1,6 +1,6 @@
 import { assert, describe, it } from "vitest";
-import { strokePath } from "../src/strokePath";
-import { TestCanvas } from "./TestCanvas";
+import { strokePath } from "../../src/path/strokePath";
+import { TestCanvas } from "../TestCanvas";
 
 describe(strokePath, () => {
 	it("strokes path", () => {

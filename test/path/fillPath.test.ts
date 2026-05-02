@@ -1,6 +1,6 @@
 import { assert, describe, it } from "vitest";
-import { fillPath } from "../src/fillPath";
-import { TestCanvas } from "./TestCanvas";
+import { fillPath } from "../../src/path/fillPath";
+import { TestCanvas } from "../TestCanvas";
 
 describe(fillPath, () => {
 	it("fills path", () => {
