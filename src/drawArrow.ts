@@ -54,12 +54,12 @@ export function drawArrow(
 	// Head
 	const headLength = options?.headLength ?? 20;
 	const headAngle = Math.PI / 12;
-	const start2EndDir = multiplyScalarMut(
+	const start2EndScaled = multiplyScalarMut(
 		normalizeMut(sub(end, start)),
 		headLength,
 	);
-	const leftHeadEdge = rotateMut(clone(start2EndDir), headAngle);
-	const rightHeadEdge = rotateMut(clone(start2EndDir), -headAngle);
+	const leftHeadEdge = rotateMut(clone(start2EndScaled), headAngle);
+	const rightHeadEdge = rotateMut(clone(start2EndScaled), -headAngle);
 
 	if (options.strokeHead) {
 		//stroke
@@ -76,8 +76,8 @@ export function drawArrow(
 		context.moveTo(end.x, end.y);
 		context.lineTo(end.x - leftHeadEdge.x, end.y - leftHeadEdge.y);
 		context.lineTo(
-			end.x - start2EndDir.x * headRatio,
-			end.y - start2EndDir.y * headRatio,
+			end.x - start2EndScaled.x * headRatio,
+			end.y - start2EndScaled.y * headRatio,
 		);
 		context.lineTo(end.x - rightHeadEdge.x, end.y - rightHeadEdge.y);
 		context.lineTo(end.x, end.y);
