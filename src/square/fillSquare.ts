@@ -1,4 +1,4 @@
-import type { IVector } from "./IVector";
+import type { IVector } from "../IVector";
 
 export function fillSquare(
 	context: CanvasRenderingContext2D,

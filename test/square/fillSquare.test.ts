@@ -1,6 +1,6 @@
 import { assert, describe, it } from "vitest";
-import { fillSquare } from "../src/fillSquare";
-import { TestCanvas } from "./TestCanvas";
+import { fillSquare } from "../../src/square/fillSquare";
+import { TestCanvas } from "../TestCanvas";
 
 describe("fillSquare", () => {
 	it("fills square", () => {
