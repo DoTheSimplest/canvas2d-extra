@@ -42,6 +42,7 @@ export function drawArrow(
 		start: IVector;
 		end: IVector;
 		headLength?: number;
+		strokeHead?: boolean;
 	},
 ) {
 	const { start, end } = options;
@@ -60,15 +61,26 @@ export function drawArrow(
 	context.stroke();
 
 	// Head
-	const headRatio = 0.85;
-	context.beginPath();
-	context.moveTo(end.x, end.y);
-	context.lineTo(end.x - leftHeadEdge.x, end.y - leftHeadEdge.y);
-	context.lineTo(
-		end.x - start2EndDir.x * headRatio,
-		end.y - start2EndDir.y * headRatio,
-	);
-	context.lineTo(end.x - rightHeadEdge.x, end.y - rightHeadEdge.y);
-	context.lineTo(end.x, end.y);
-	context.fill();
+	if (options.strokeHead) {
+		//stroke
+		context.beginPath();
+		context.moveTo(end.x, end.y);
+		context.lineTo(end.x - leftHeadEdge.x, end.y - leftHeadEdge.y);
+		context.moveTo(end.x, end.y);
+		context.lineTo(end.x - rightHeadEdge.x, end.y - rightHeadEdge.y);
+		context.stroke();
+	} else {
+		//fill
+		const headRatio = 0.85;
+		context.beginPath();
+		context.moveTo(end.x, end.y);
+		context.lineTo(end.x - leftHeadEdge.x, end.y - leftHeadEdge.y);
+		context.lineTo(
+			end.x - start2EndDir.x * headRatio,
+			end.y - start2EndDir.y * headRatio,
+		);
+		context.lineTo(end.x - rightHeadEdge.x, end.y - rightHeadEdge.y);
+		context.lineTo(end.x, end.y);
+		context.fill();
+	}
 }
