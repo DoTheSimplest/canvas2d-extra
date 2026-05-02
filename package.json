@@ -1,7 +1,11 @@
 {
   "devDependencies": {
     "@biomejs/biome": "2.4.14",
+    "@vitest/browser-playwright": "^4.1.5",
     "esbuild": "^0.28.0",
     "vitest": "^4.1.5"
+  },
+  "scripts": {
+    "test:browser": "vitest"
   }
 }
