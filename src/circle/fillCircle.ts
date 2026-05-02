@@ -4,9 +4,9 @@ import { circle } from "./circle";
 export function fillCircle(
 	context: CanvasRenderingContext2D,
 	center: IVector,
-	size: number,
+	radius: number,
 ) {
 	context.beginPath();
-	circle(context, center, size);
+	circle(context, center, radius);
 	context.fill();
 }
