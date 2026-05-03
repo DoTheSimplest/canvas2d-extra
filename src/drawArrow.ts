@@ -5,7 +5,7 @@ export function rotateMut(vector: IVector, angle: number) {
 	const s = Math.sin(angle);
 	const { x, y } = vector;
 	vector.x = c * x - s * y;
-	vector.y = s * x - c * y;
+	vector.y = s * x + c * y;
 	return vector;
 }
 
