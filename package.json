@@ -35,6 +35,8 @@
 	},
 	"scripts": {
 		"test:browser": "vitest",
-		"build:types": "tsc -p tsconfig.build.json"
+		"build:types": "tsc -p tsconfig.build.json",
+		"build:js": "esbuild src/index.ts --bundle --format=esm --outfile=dist/bundle.min.js",
+		"build": "npm run build:types && npm run build:js"
 	}
 }
