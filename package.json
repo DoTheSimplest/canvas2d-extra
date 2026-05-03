@@ -1,4 +1,21 @@
 {
+	"name": "canvas2d-extra",
+	"version": "0.1.0",
+	"description": "Functions for html canvas 2D",
+	"keywords": [
+		"front-end",
+		"canvas"
+	],
+	"author": "DoTheSimplest",
+	"license": "MIT",
+	"homepage": "https://github.com/DoTheSimplest/canvas2d-extra#readme",
+	"bugs": {
+		"url": "https://github.com/DoTheSimplest/canvas2d-extra/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DoTheSimplest/canvas2d-extra.git"
+	},
 	"files": [
 		"dist"
 	],
