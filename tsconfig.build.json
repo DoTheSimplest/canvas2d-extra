@@ -1,0 +1,11 @@
+{
+	"compilerOptions": {
+		"emitDeclarationOnly": true,
+		"declaration": true,
+		"outDir": "dist",
+		"stripInternal": true,
+		"target": "esnext",
+		"rootDir": "./"
+	},
+	"include": ["src/index.ts"]
+}
